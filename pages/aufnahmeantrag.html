@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aufnahmeantrag - SV Hohenfurch Tennis</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tennis-ball"></i>
+                <span>SV Hohenfurch</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="vorstandschaft.html" class="nav-link">Vorstandschaft</a></li>
+                <li><a href="trainer.html" class="nav-link">Trainer</a></li>
+                <li><a href="angebote.html" class="nav-link">Angebote</a></li>
+                <li><a href="termine.html" class="nav-link">Termine</a></li>
+                <li><a href="mannschaften.html" class="nav-link">Mannschaften</a></li>
+                <li><a href="jugendmannschaften.html" class="nav-link">Jugend</a></li>
+                <li><a href="regeln.html" class="nav-link">Regeln/BTV</a></li>
+                <li><a href="aufnahmeantrag.html" class="nav-link cta-btn active">Mitglied werden</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Mitglied werden</h1>
+                <p>Werden Sie Teil unserer Tennis-Familie</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application-form">
+        <div class="container">
+            <div class="form-container" data-aos="fade-up">
+                <div class="form-header">
+                    <h2>Aufnahmeantrag</h2>
+                    <p>Füllen Sie das Formular aus und werden Sie Mitglied im SV Hohenfurch Tennis Club</p>
+                </div>
+                
+                <form class="membership-form" id="membershipForm">
+                    <div class="form-section">
+                        <h3>Persönliche Angaben</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">Vorname *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nachname *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="birthDate">Geburtsdatum *</label>
+                                <input type="date" id="birthDate" name="birthDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Geschlecht</label>
+                                <select id="gender" name="gender">
+                                    <option value="">Bitte wählen</option>
+                                    <option value="male">Männlich</option>
+                                    <option value="female">Weiblich</option>
+                                    <option value="diverse">Divers</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Kontaktdaten</h3>
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="email">E-Mail Adresse *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefonnummer</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobilnummer</label>
+                                <input type="tel" id="mobile" name="mobile">
+                            </div>
+                            <div class="form-group">
+                                <label for="street">Straße & Hausnummer *</label>
+                                <input type="text" id="street" name="street" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="zipCode">PLZ *</label>
+                                <input type="text" id="zipCode" name="zipCode" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">Ort *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Tennis-Erfahrung</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="experience">Spielerfahrung</label>
+                                <select id="experience" name="experience">
+                                    <option value="">Bitte wählen</option>
+                                    <option value="beginner">Anfänger</option>
+                                    <option value="intermediate">Fortgeschritten</option>
+                                    <option value="advanced">Leistungsspieler</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ltr">LTR (Leistungsklasse)</label>
+                                <input type="text" id="ltr" name="ltr" placeholder="z.B. LK 15">
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="interests">Interessensbereiche</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="recreational">
+                                    <span class="checkmark"></span>
+                                    Freizeittennis
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="competition">
+                                    <span class="checkmark"></span>
+                                    Wettkampftennis
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="training">
+                                    <span class="checkmark"></span>
+                                    Trainingsteilnahme
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="youth">
+                                    <span class="checkmark"></span>
+                                    Jugendförderung
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Mitgliedschaft</h3>
+                        <div class="membership-options">
+                            <div class="membership-option">
+                                <input type="radio" id="full" name="membershipType" value="full" checked>
+                                <label for="full">
+                                    <div class="option-content">
+                                        <h4>Vollmitgliedschaft</h4>
+                                        <p class="price">120€/Jahr</p>
+                                        <ul>
+                                            <li>Platznutzung ganzjährig</li>
+                                            <li>Teilnahme an Vereinsturnieren</li>
+                                            <li>Clubhaus-Nutzung</li>
+                                            <li>Ermäßigungen bei Training</li>
+                                        </ul>
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="membership-option">
+                                <input type="radio" id="youth" name="membershipType" value="youth">
+                                <label for="youth">
+                                    <div class="option-content">
+                                        <h4>Jugendmitgliedschaft</h4>
+                                        <p class="price">60€/Jahr</p>
+                                        <ul>
+                                            <li>Bis 18 Jahre</li>
+                                            <li>Alle Vollmitglied-Vorteile</li>
+                                            <li>Jugendtraining inklusive</li>
+                                            <li>Ermäßigte Preise</li>
+                                        </ul>
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="membership-option">
+                                <input type="radio" id="family" name="membershipType" value="family">
+                                <label for="family">
+                                    <div class="option-content">
+                                        <h4>Familienmitgliedschaft</h4>
+                                        <p class="price">280€/Jahr</p>
+                                        <ul>
+                                            <li>Bis zu 4 Personen</li>
+                                            <li>Alle Vollmitglied-Vorteile</li>
+                                            <li>Zusätzliche Familienrabatte</li>
+                                            <li>Gemeinsame Aktivitäten</li>
+                                        </ul>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Zusätzliche Angaben</h3>
+                        <div class="form-group full-width">
+                            <label for="comments">Anmerkungen / Fragen</label>
+                            <textarea id="comments" name="comments" rows="4" placeholder="Hier können Sie zusätzliche Informationen oder Fragen eintragen..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-agreements">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agreements" value="terms" required>
+                                <span class="checkmark"></span>
+                                Ich akzeptiere die <a href="regeln.html">Vereinssatzung und Ordnungen</a> *
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agreements" value="privacy" required>
+                                <span class="checkmark"></span>
+                                Ich stimme der Datenschutzerklärung zu *
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agreements" value="newsletter">
+                                <span class="checkmark"></span>
+                                Ich möchte den Newsletter erhalten
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span>Antrag absenden</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p class="submit-note">Nach dem Absenden erhalten Sie eine Bestätigung per E-Mail.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tennis-ball"></i>
+                        <span>SV Hohenfurch</span>
+                    </div>
+                    <p>Tennis mit Leidenschaft seit 1998. Erleben Sie Sport in einer einzigartigen Gemeinschaft.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="vorstandschaft.html">Vorstandschaft</a></li>
+                        <li><a href="trainer.html">Trainer</a></li>
+                        <li><a href="angebote.html">Angebote</a></li>
+                        <li><a href="termine.html">Termine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Tennis</h3>
+                    <ul>
+                        <li><a href="mannschaften.html">Mannschaften</a></li>
+                        <li><a href="jugendmannschaften.html">Jugend</a></li>
+                        <li><a href="regeln.html">Regeln/BTV</a></li>
+                        <li><a href="aufnahmeantrag.html">Mitglied werden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tennisanlage Hohenfurch<br>86978 Hohenfurch</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+49 (0) 8861 123456</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@sv-hohenfurch-tennis.de</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SV Hohenfurch Tennis Club. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

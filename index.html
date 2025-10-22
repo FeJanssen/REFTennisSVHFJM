@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SV Hohenfurch Tennis - Moderner Tennisverein</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="tennis-ball-loader"></div>
+            <h2>SV Hohenfurch</h2>
+            <p>Tennis mit Leidenschaft</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tennis-ball"></i>
+                <span>SV Hohenfurch</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="pages/vorstandschaft.html" class="nav-link">Vorstandschaft</a></li>
+                <li><a href="pages/trainer.html" class="nav-link">Trainer</a></li>
+                <li><a href="pages/angebote.html" class="nav-link">Angebote</a></li>
+                <li><a href="pages/termine.html" class="nav-link">Termine</a></li>
+                <li><a href="pages/mannschaften.html" class="nav-link">Mannschaften</a></li>
+                <li><a href="pages/jugendmannschaften.html" class="nav-link">Jugend</a></li>
+                <li><a href="pages/regeln.html" class="nav-link">Regeln/BTV</a></li>
+                <li><a href="pages/aufnahmeantrag.html" class="nav-link cta-btn">Mitglied werden</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="tennis-court-animation"></div>
+            <div class="floating-balls">
+                <div class="ball ball-1"></div>
+                <div class="ball ball-2"></div>
+                <div class="ball ball-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">SV Hohenfurch</span>
+                    <span class="title-line highlight">Tennis Club</span>
+                </h1>
+                <p class="hero-subtitle">Erleben Sie Tennis auf höchstem Niveau in einer einzigartigen Atmosphäre. Tradition trifft auf moderne Spielkultur.</p>
+                <div class="hero-buttons">
+                    <a href="pages/aufnahmeantrag.html" class="btn btn-primary">
+                        <span>Mitglied werden</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="pages/angebote.html" class="btn btn-secondary">
+                        <span>Unsere Angebote</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="400">0</div>
+                    <div class="stat-label">Mitglieder</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4">0</div>
+                    <div class="stat-label">Tennisplätze</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Jahre Erfahrung</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Scrollen für mehr</span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Warum SV Hohenfurch?</h2>
+                <p class="section-subtitle">Entdecken Sie, was uns zum besonderen Tennisverein macht</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Erfolgreiche Mannschaften</h3>
+                    <p>Unsere Teams spielen erfolgreich in verschiedenen Ligen und fördern den Wettkampfgeist.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Starke Gemeinschaft</h3>
+                    <p>Ein familiäres Umfeld, in dem sich Spieler aller Altersgruppen wohlfühlen und entwickeln können.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Professionelle Trainer</h3>
+                    <p>Erfahrene und zertifizierte Trainer begleiten Sie auf Ihrem Weg zum besseren Tennis.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Vielseitiges Programm</h3>
+                    <p>Von Anfängerkursen bis zu Wettkampftraining - für jeden das passende Angebot.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2>Tennis mit Tradition</h2>
+                    <p>Seit über 100 Jahren ist der SV Hohenfurch Tennis Club eine feste Größe in der regionalen Tennisszene. Was als kleiner Verein begann, hat sich zu einem modernen Tennis-Zentrum entwickelt, das Tradition und Innovation perfekt verbindet.</p>
+                    <p>Unsere vier erstklassigen Tennisplätze bieten optimale Bedingungen für Training und Wettkampf. Mit unserem erfahrenen Trainerteam und einem starken Gemeinschaftsgefühl schaffen wir die perfekte Atmosphäre für Tennis auf höchstem Niveau.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>4 moderne Tennisplätze</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ganzjährige Saison</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Alle Spielstärken willkommen</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-placeholder">
+                        <i class="fas fa-tennis-ball"></i>
+                        <p>Tennisplatz Bild</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Bereit für Ihr Tennis-Abenteuer?</h2>
+                <p>Werden Sie Teil unserer Tennis-Familie und erleben Sie Sport auf einem neuen Level.</p>
+                <a href="pages/aufnahmeantrag.html" class="btn btn-primary btn-large">
+                    <span>Jetzt Mitglied werden</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tennis-ball"></i>
+                        <span>SV Hohenfurch</span>
+                    </div>
+                    <p>Tennis mit Leidenschaft seit 1924. Erleben Sie Sport in einer einzigartigen Gemeinschaft.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="pages/vorstandschaft.html">Vorstandschaft</a></li>
+                        <li><a href="pages/trainer.html">Trainer</a></li>
+                        <li><a href="pages/angebote.html">Angebote</a></li>
+                        <li><a href="pages/termine.html">Termine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Tennis</h3>
+                    <ul>
+                        <li><a href="pages/mannschaften.html">Mannschaften</a></li>
+                        <li><a href="pages/jugendmannschaften.html">Jugend</a></li>
+                        <li><a href="pages/regeln.html">Regeln/BTV</a></li>
+                        <li><a href="pages/aufnahmeantrag.html">Mitglied werden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tennisanlage Hohenfurch<br>86978 Hohenfurch</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+49 (0) 8861 123456</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@sv-hohenfurch-tennis.de</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SV Hohenfurch Tennis Club. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

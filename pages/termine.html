@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termine - SV Hohenfurch Tennis</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tennis-ball"></i>
+                <span>SV Hohenfurch</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="vorstandschaft.html" class="nav-link">Vorstandschaft</a></li>
+                <li><a href="trainer.html" class="nav-link">Trainer</a></li>
+                <li><a href="angebote.html" class="nav-link">Angebote</a></li>
+                <li><a href="termine.html" class="nav-link active">Termine</a></li>
+                <li><a href="mannschaften.html" class="nav-link">Mannschaften</a></li>
+                <li><a href="jugendmannschaften.html" class="nav-link">Jugend</a></li>
+                <li><a href="regeln.html" class="nav-link">Regeln/BTV</a></li>
+                <li><a href="aufnahmeantrag.html" class="nav-link cta-btn">Mitglied werden</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Termine & Events</h1>
+                <p>Alle wichtigen Termine und Veranstaltungen im Überblick</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Calendar -->
+    <section class="events-calendar">
+        <div class="container">
+            <div class="calendar-header" data-aos="fade-up">
+                <h2>Kommende Termine</h2>
+                <div class="calendar-navigation">
+                    <button class="btn btn-outline" id="prevMonth">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <span class="current-month" id="currentMonth">Oktober 2024</span>
+                    <button class="btn btn-outline" id="nextMonth">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="event-date">
+                        <div class="date-day">28</div>
+                        <div class="date-month">Okt</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Vereinsmeisterschaft 2024</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> 10:00 - 18:00 Uhr</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Tennisanlage Hohenfurch</p>
+                        <p class="event-description">Unser jährliches Highlight - die Vereinsmeisterschaft in verschiedenen Kategorien.</p>
+                        <div class="event-category tournament">Turnier</div>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="event-date">
+                        <div class="date-day">15</div>
+                        <div class="date-month">Nov</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Herbsttraining Jugend</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> 14:00 - 16:00 Uhr</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Halle Schongau</p>
+                        <p class="event-description">Beginn der Hallensaison für unsere Jugendgruppen.</p>
+                        <div class="event-category training">Training</div>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="event-date">
+                        <div class="date-day">22</div>
+                        <div class="date-month">Nov</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Jahreshauptversammlung</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> 19:00 Uhr</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Sportheim Hohenfurch</p>
+                        <p class="event-description">Jahresrückblick, Neuwahlen und Planungen für die neue Saison.</p>
+                        <div class="event-category meeting">Versammlung</div>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="event-date">
+                        <div class="date-day">08</div>
+                        <div class="date-month">Dez</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Nikolausturnier</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> 15:00 - 19:00 Uhr</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Tennishalle Schongau</p>
+                        <p class="event-description">Traditionelles Nikolausturnier mit Glühwein und Lebkuchen.</p>
+                        <div class="event-category tournament">Turnier</div>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="event-date">
+                        <div class="date-day">20</div>
+                        <div class="date-month">Dez</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Winterpause beginnt</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> Ganztägig</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Vereinsgelände</p>
+                        <p class="event-description">Ende der Außensaison - Plätze gehen in die Winterpause.</p>
+                        <div class="event-category info">Information</div>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="event-date">
+                        <div class="date-day">15</div>
+                        <div class="date-month">Mär</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Saisonvorbereitung 2025</h3>
+                        <p class="event-time"><i class="fas fa-clock"></i> 09:00 - 17:00 Uhr</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Vereinsgelände</p>
+                        <p class="event-description">Arbeitseinsatz zur Vorbereitung der neuen Tennissaison.</p>
+                        <div class="event-category work">Arbeitseinsatz</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regular Schedule -->
+    <section class="regular-schedule">
+        <div class="container">
+            <div class="schedule-content" data-aos="fade-up">
+                <h2>Regelmäßige Termine</h2>
+                <div class="schedule-grid">
+                    <div class="schedule-item">
+                        <div class="schedule-day">Montag</div>
+                        <div class="schedule-times">
+                            <div class="time-slot">
+                                <span class="time">16:00 - 17:00</span>
+                                <span class="activity">Ballschule (4-6 Jahre)</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">17:00 - 18:30</span>
+                                <span class="activity">Jugendtraining U12</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-day">Mittwoch</div>
+                        <div class="schedule-times">
+                            <div class="time-slot">
+                                <span class="time">15:00 - 16:30</span>
+                                <span class="activity">Jugendtraining U14</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">18:00 - 19:30</span>
+                                <span class="activity">Erwachsenen-Training</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-day">Freitag</div>
+                        <div class="schedule-times">
+                            <div class="time-slot">
+                                <span class="time">16:30 - 18:00</span>
+                                <span class="activity">Wettkampftraining</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">19:00 - 20:00</span>
+                                <span class="activity">Fitness-Tennis</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-day">Samstag</div>
+                        <div class="schedule-times">
+                            <div class="time-slot">
+                                <span class="time">09:00 - 12:00</span>
+                                <span class="activity">Freies Spiel</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">14:00 - 17:00</span>
+                                <span class="activity">Mannschaftstraining</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tennis-ball"></i>
+                        <span>SV Hohenfurch</span>
+                    </div>
+                    <p>Tennis mit Leidenschaft seit 1998. Erleben Sie Sport in einer einzigartigen Gemeinschaft.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="vorstandschaft.html">Vorstandschaft</a></li>
+                        <li><a href="trainer.html">Trainer</a></li>
+                        <li><a href="angebote.html">Angebote</a></li>
+                        <li><a href="termine.html">Termine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Tennis</h3>
+                    <ul>
+                        <li><a href="mannschaften.html">Mannschaften</a></li>
+                        <li><a href="jugendmannschaften.html">Jugend</a></li>
+                        <li><a href="regeln.html">Regeln/BTV</a></li>
+                        <li><a href="aufnahmeantrag.html">Mitglied werden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tennisanlage Hohenfurch<br>86978 Hohenfurch</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+49 (0) 8861 123456</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@sv-hohenfurch-tennis.de</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SV Hohenfurch Tennis Club. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
